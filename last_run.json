@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-11-28T21:29+00:00",
+ "ran_at": "2026-11-29T12:18+00:00",
  "counts": {
-  "fetched": 336,
-  "relevant": 7,
+  "fetched": 361,
+  "relevant": 3,
   "new": 0,
   "by_company": {
-   "Amazon": 336
+   "Amazon": 361
   }
  },
  "errors": [
@@ -73,83 +73,6 @@
     "category": "Administrative Support",
     "posted_date": "2026-11-27",
     "summary": "offers significant opportunities for rapid growth and is a great place to learn about various businesses at Amazon.\nKey job responsibilities\n- Must have knowledge of an application’s functionality. They know what functionality is available in their system and how to configure it to work for business processes\n- Help customers author and release accounting configurations using home grown business configuration management solutions.\n- Troubleshoot integration issues by partnering with internal technical teams across the orgs.\n- Work very closely with the technical teams across Amazon's lines of businesses to come up with innovative solutions that will accelerate the adoption of technology…"
-   }
-  },
-  {
-   "company": "Amazon",
-   "job_id": "10615427",
-   "title": "Data Center Engineering Operations Engineer, Data center engineering operation ",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "November 26, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10615427/data-center-engineering-operations-engineer-data-center-engineering-operation",
-   "source": "amazon",
-   "details": {
-    "tech": [
-     "AWS"
-    ],
-    "experience": "2+ years",
-    "employment": "Full time",
-    "category": "Operations, IT, & Support Engineering",
-    "posted_date": "2026-11-26",
-    "summary": "Following are the primary responsibilities (but not limited to) of Data Center Engineering Operations (DCEO) Engineer:\nOperations and Maintenance:\n· Ownership of all Data Center changes/events/incidents/problems from beginning to end as well as overseeing the completion of post-mortems, root cause analysis and follow-up resolution actions.\n· Responsible for ensuring maintenance/ repairs of site-critical facility infrastructure or a Data Center are planned and executed to the best interest of the business.\n· Responsible for Asset and Inventory management.\n· Develop and maintain method statements, standard operating procedures, emergency response procedures, preventive maintenance programs,…"
-   }
-  },
-  {
-   "company": "Amazon",
-   "job_id": "10615426",
-   "title": "Data Center Engineering Operations Engineer, Data center engineering operation ",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "November 26, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10615426/data-center-engineering-operations-engineer-data-center-engineering-operation",
-   "source": "amazon",
-   "details": {
-    "tech": [
-     "AWS"
-    ],
-    "experience": "2+ years",
-    "employment": "Full time",
-    "category": "Operations, IT, & Support Engineering",
-    "posted_date": "2026-11-26",
-    "summary": "Following are the primary responsibilities (but not limited to) of Data Center Engineering Operations (DCEO) Engineer:\nOperations and Maintenance:\n· Ownership of all Data Center changes/events/incidents/problems from beginning to end as well as overseeing the completion of post-mortems, root cause analysis and follow-up resolution actions.\n· Responsible for ensuring maintenance/ repairs of site-critical facility infrastructure or a Data Center are planned and executed to the best interest of the business.\n· Responsible for Asset and Inventory management.\n· Develop and maintain method statements, standard operating procedures, emergency response procedures, preventive maintenance programs,…"
-   }
-  },
-  {
-   "company": "Amazon",
-   "job_id": "10615143",
-   "title": "Data Center Technician, Data Center Operations (DCO)",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "November 26, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10615143/data-center-technician-data-center-operations-dco",
-   "source": "amazon",
-   "details": {
-    "tech": [
-     "AWS",
-     "Linux"
-    ],
-    "experience": "2+ years",
-    "employment": "Full time",
-    "category": "Operations, IT, & Support Engineering",
-    "posted_date": "2026-11-26",
-    "summary": "Design, implement, and maintain Linux-based server infrastructures with a focus on reliability and scalability.\nPerform comprehensive system monitoring, diagnostics, and performance optimization\n Configure and manage network hardware, including switches, routers, and complex cabling systems\n Develop and maintain robust backup and disaster recovery strategies.\n Collaborate with cross-functional teams to ensure seamless technological integration.\nAbout the team\nAbout AWS\nDiverse Experiences \nAmazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting,…"
-   }
-  },
-  {
-   "company": "Amazon",
-   "job_id": "10615141",
-   "title": "Data Center Engineering Operations Engineer",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "November 26, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10615141/data-center-engineering-operations-engineer",
-   "source": "amazon",
-   "details": {
-    "tech": [
-     "AWS"
-    ],
-    "experience": "2+ years",
-    "employment": "Full time",
-    "category": "Operations, IT, & Support Engineering",
-    "posted_date": "2026-11-26",
-    "summary": "and SME fields include, but are not limited to:\nOperations and Maintenance:\n· Ownership of all Data Center changes/events/incidents/problems from beginning to end as well as overseeing the completion of post-mortems, root cause analysis and follow-up resolution actions.\n· Responsible for ensuring maintenance/ repairs of site-critical facility infrastructure or a Data Center are planned and executed to the best interest of the business.\n· Responsible for Asset and Inventory management.\n· Develop and maintain method statements, standard operating procedures, emergency response procedures, preventive maintenance programs, and all technical documentation.\n· Ensure standardization and…"
    }
   }
  ]

@@ -1,58 +1,18 @@
 {
- "ran_at": "2026-12-01T04:23+00:00",
+ "ran_at": "2026-12-01T21:42+00:00",
  "counts": {
-  "fetched": 340,
-  "relevant": 2,
+  "fetched": 346,
+  "relevant": 0,
   "new": 0,
   "by_company": {
-   "Amazon": 340
+   "Amazon": 346
   }
  },
  "errors": [
-  "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
+  "PTC: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs",
   "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
   "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
   "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
- "jobs": [
-  {
-   "company": "Amazon",
-   "job_id": "10616174",
-   "title": "Data Centre Engineering Operations Engineer, Data Centre Engineering Operations engineer",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "November 30, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10616174/data-centre-engineering-operations-engineer-data-centre-engineering-operations-engineer",
-   "source": "amazon",
-   "details": {
-    "tech": [
-     "AWS"
-    ],
-    "experience": "2+ years",
-    "employment": "Full time",
-    "category": "Operations, IT, & Support Engineering",
-    "posted_date": "2026-11-30",
-    "summary": "1/ Manage day-to-day engineering operations of data center critical infrastructure\n2/ Plan and execute corrective and preventative maintenance\n3/ Respond to facility incidents as a first responder\n4/ Supervise specialist vendors and contractors\n5/ Drive operational excellence across safety, security, availability, and cost\n6/ Develop into a subject matter expert for your facility\nWhat You'll Need:\n1/ Experience in critical facilities management\n2/ Strong technical understanding of data center systems\n3/ Results-driven mindset with a focus on continuous improvement\nWhy It Matters: You're not just maintaining a building — you're ensuring the reliability of infrastructure that millions of AWS…"
-   }
-  },
-  {
-   "company": "Amazon",
-   "job_id": "10615801",
-   "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "November 27, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist",
-   "source": "amazon",
-   "details": {
-    "tech": [
-     "AWS",
-     "Excel"
-    ],
-    "experience": "2+ years",
-    "employment": "Full time",
-    "category": "Operations, IT, & Support Engineering",
-    "posted_date": "2026-11-27",
-    "summary": "Key job responsibilities\nLogistics Specialists are expected to understand all aspects of transportation, shipping and receiving as well as inventory control, adhere to strict safety standards, maintain very high quality, and be willing and able to work on material handling equipment (i.e Pallet Jack).\n - Completing manual tasks, such as assembling, addressing and arranging for the shipment of materials, handling incoming shipments, unpack boxes and verify contents\n - Load and unload large equipment utilizing pallet jacks\n - Maintain accountability of in-stock components as well as receive and process inbound shipments\n - Assist with ongoing requests to ensure that proper stock levels are…"
-   }
-  }
- ]
+ "jobs": []
 }

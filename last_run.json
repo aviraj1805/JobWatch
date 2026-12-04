@@ -1,38 +1,18 @@
 {
- "ran_at": "2026-12-04T04:39+00:00",
+ "ran_at": "2026-12-04T21:47+00:00",
  "counts": {
-  "fetched": 358,
-  "relevant": 1,
+  "fetched": 360,
+  "relevant": 0,
   "new": 0,
   "by_company": {
-   "CSG International": 20,
-   "Amazon": 338
+   "Amazon": 360
   }
  },
  "errors": [
-  "PTC: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs",
+  "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
+  "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
   "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
   "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
- "jobs": [
-  {
-   "company": "CSG International",
-   "job_id": "32236",
-   "title": "Product Support Analyst I",
-   "location": "India Remote",
-   "posted": "Posted 10 Days Ago",
-   "url": "https://csgi.wd5.myworkdayjobs.com/en-US/CSGCareers/job/India-Remote/Product-Support-Analyst-I_32236",
-   "source": "workday",
-   "details": {
-    "tech": [
-     "R"
-    ],
-    "experience": "1–3 years",
-    "employment": "Full time",
-    "category": "",
-    "posted_date": "2026-11-23",
-    "summary": "Hi, I'm Arpana D.R , your Recruiter and guide to joining CSG! We are excited to learn more about you and your unique background.\n At CSG, you're more than your resume. We want your diverse perspective and unique background to help us enrich the work we do together. We believe that by channelling the power of all, we make ordinary customer and employee experiences extraordinary.\n This is your opportunity to join one of our high-performing teams. Channel the power of YOU and begin the journey to becoming a CSGer.\n We are looking for Product Support Analyst I who will:  \n You will accept incoming phone calls from external customers (such as Merchants, Resellers and ISO’s), Transaction…"
-   }
-  }
- ]
+ "jobs": []
 }

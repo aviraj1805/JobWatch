@@ -1,18 +1,38 @@
 {
- "ran_at": "2026-12-08T03:19+00:00",
+ "ran_at": "2026-12-08T14:44+00:00",
  "counts": {
-  "fetched": 347,
-  "relevant": 0,
-  "new": 0,
+  "fetched": 346,
+  "relevant": 1,
+  "new": 1,
   "by_company": {
-   "Amazon": 347
+   "Amazon": 346
   }
  },
  "errors": [
-  "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
-  "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
+  "PTC: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs",
+  "CSG International: 429 Client Error: Too Many Requests for url: https://csgi.wd5.myworkdayjobs.com/wday/cxs/csgi/CSGCareers/jobs",
   "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
   "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
- "jobs": []
+ "jobs": [
+  {
+   "company": "Amazon",
+   "job_id": "10622885",
+   "title": "Data Center Infrastructure Engineer, Fire Protection, Mech, Fire and Water System Engineering",
+   "location": "Mumbai, Maharashtra, IND",
+   "posted": "December  8, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10622885/data-center-infrastructure-engineer-fire-protection-mech-fire-and-water-system-engineering",
+   "source": "amazon",
+   "details": {
+    "tech": [
+     "AWS"
+    ],
+    "experience": "Not stated",
+    "employment": "Full time",
+    "category": "Facilities, Maintenance, & Real Estate",
+    "posted_date": "2026-12-08",
+    "summary": "Prepare prescriptive designs for building fire suppression, alarm, and detection systems, and develop performance-based design elements as needed to meet project goals across multiple data center builds.\n- Perform water supply analysis and design for fire water service to buildings, coordinating with third-party vendors to establish site infrastructure requirements and reviewing all design disciplines for compliance with fire protection standards.\n- Produce concept and detailed designs based on local code requirements and the requirements of Authorities Having Jurisdiction (AHJ), and manage construction documents, installation standards, testing, inspections, and submittal reviews.\n- Lead…"
+   }
+  }
+ ]
 }

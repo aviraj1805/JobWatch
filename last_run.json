@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-12-07T13:56+00:00",
+ "ran_at": "2026-12-08T03:19+00:00",
  "counts": {
-  "fetched": 358,
+  "fetched": 347,
   "relevant": 0,
   "new": 0,
   "by_company": {
-   "Amazon": 358
+   "Amazon": 347
   }
  },
  "errors": [

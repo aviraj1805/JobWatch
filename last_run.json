@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-12-09T00:30+00:00",
+ "ran_at": "2026-12-09T17:07+00:00",
  "counts": {
-  "fetched": 338,
+  "fetched": 351,
   "relevant": 1,
-  "new": 0,
+  "new": 1,
   "by_company": {
-   "Amazon": 338
+   "Amazon": 351
   }
  },
  "errors": [
@@ -17,21 +17,25 @@
  "jobs": [
   {
    "company": "Amazon",
-   "job_id": "10622885",
-   "title": "Data Center Infrastructure Engineer, Fire Protection, Mech, Fire and Water System Engineering",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "December  8, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10622885/data-center-infrastructure-engineer-fire-protection-mech-fire-and-water-system-engineering",
+   "job_id": "10624370",
+   "title": "BI Financial Analyst, AFFS Accounting Onboarding ",
+   "location": "Pune, Maharashtra, IND",
+   "posted": "December  9, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10624370/bi-financial-analyst-affs-accounting-onboarding",
    "source": "amazon",
    "details": {
     "tech": [
-     "AWS"
+     "Python",
+     "SQL",
+     "ETL",
+     "AWS",
+     "Excel"
     ],
-    "experience": "Not stated",
+    "experience": "1+ years",
     "employment": "Full time",
-    "category": "Facilities, Maintenance, & Real Estate",
-    "posted_date": "2026-12-08",
-    "summary": "Prepare prescriptive designs for building fire suppression, alarm, and detection systems, and develop performance-based design elements as needed to meet project goals across multiple data center builds.\n- Perform water supply analysis and design for fire water service to buildings, coordinating with third-party vendors to establish site infrastructure requirements and reviewing all design disciplines for compliance with fire protection standards.\n- Produce concept and detailed designs based on local code requirements and the requirements of Authorities Having Jurisdiction (AHJ), and manage construction documents, installation standards, testing, inspections, and submittal reviews.\n- Lead…"
+    "category": "Finance & Accounting",
+    "posted_date": "2026-12-09",
+    "summary": "The ideal candidate is a highly analytical and critical thinker with advanced problem-solving, data mining, and scripting (Python) skills.\n- They enjoy collaborating with top data engineers, BIEs, product managers and software developers to make decisions for Amazon's retail and operations teams.\n- The candidate will be responsible for metrics, dashboards, and measurement across Promise platforms and fulfillment signal products to help improve evaluate inventory, fulfillment capabilities, and carrier capabilities.\n- Your work will have a direct impact on Amazon's business and customer promise.\nAbout the team\nAmazon's Finance Operations, Accounting & Analysis (FOAA) team is a fast-paced,…"
    }
   }
  ]

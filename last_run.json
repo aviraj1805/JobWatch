@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-12-10T18:40+00:00",
+ "ran_at": "2026-12-11T06:55+00:00",
  "counts": {
-  "fetched": 352,
-  "relevant": 1,
-  "new": 0,
+  "fetched": 340,
+  "relevant": 2,
+  "new": 1,
   "by_company": {
-   "Amazon": 352
+   "Amazon": 340
   }
  },
  "errors": [
@@ -36,6 +36,26 @@
     "category": "Finance & Accounting",
     "posted_date": "2026-12-09",
     "summary": "The ideal candidate is a highly analytical and critical thinker with advanced problem-solving, data mining, and scripting (Python) skills.\n- They enjoy collaborating with top data engineers, BIEs, product managers and software developers to make decisions for Amazon's retail and operations teams.\n- The candidate will be responsible for metrics, dashboards, and measurement across Promise platforms and fulfillment signal products to help improve evaluate inventory, fulfillment capabilities, and carrier capabilities.\n- Your work will have a direct impact on Amazon's business and customer promise.\nAbout the team\nAmazon's Finance Operations, Accounting & Analysis (FOAA) team is a fast-paced,…"
+   }
+  },
+  {
+   "company": "Amazon",
+   "job_id": "10626330",
+   "title": "Functional App Analyst, AFFS Accounting Onboarding ",
+   "location": "Pune, Maharashtra, IND",
+   "posted": "December 10, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10626330/functional-app-analyst-affs-accounting-onboarding",
+   "source": "amazon",
+   "details": {
+    "tech": [
+     "SQL",
+     "SAP"
+    ],
+    "experience": "2+ years",
+    "employment": "Full time",
+    "category": "Finance & Accounting",
+    "posted_date": "2026-12-10",
+    "summary": "offers significant opportunities for rapid growth and is a great place to learn about various businesses at Amazon.\nKey job responsibilities\n- Must have knowledge of an application’s functionality. They know what functionality is available in their system and how to configure it to work for business processes\n- Help customers author and release accounting configurations using home grown business configuration management solutions.\n- Troubleshoot integration issues by partnering with internal technical teams across the orgs.\n- Work very closely with the technical teams across Amazon's lines of businesses to come up with innovative solutions that will accelerate the adoption of technology…"
    }
   }
  ]

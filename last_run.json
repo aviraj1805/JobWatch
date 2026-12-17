@@ -1,11 +1,11 @@
 {
- "ran_at": "2026-12-16T21:59+00:00",
+ "ran_at": "2026-12-17T10:14+00:00",
  "counts": {
-  "fetched": 344,
-  "relevant": 2,
-  "new": 0,
+  "fetched": 339,
+  "relevant": 4,
+  "new": 2,
   "by_company": {
-   "Amazon": 344
+   "Amazon": 339
   }
  },
  "errors": [
@@ -15,6 +15,44 @@
   "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
  "jobs": [
+  {
+   "company": "Amazon",
+   "job_id": "10631741",
+   "title": "Data Center Engineering Operations engineer, BOM Infraops ",
+   "location": "Mumbai, Maharashtra, IND",
+   "posted": "December 17, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops",
+   "source": "amazon",
+   "details": {
+    "tech": [
+     "AWS"
+    ],
+    "experience": "2+ years",
+    "employment": "Full time",
+    "category": "Operations, IT, & Support Engineering",
+    "posted_date": "2026-12-17",
+    "summary": "requires hands-on management of mechanical infrastructure, including preventive maintenance, troubleshooting, and emergency response. The position will require 24x7 on-call support and rotational shifts (need basis general shift). \nKey job responsibilities\n Following are the primary responsibilities (but not limited to) of Data Center Engineering Operations (DCEO) Engineer:\n Operations and Maintenance:\n · Ownership of all Data Center changes/events/incidents/problems from beginning to end as well as overseeing the completion of post-mortems, root cause analysis and follow-up resolution actions.\n · Responsible for ensuring maintenance/ repairs of site-critical facility infrastructure or a…"
+   }
+  },
+  {
+   "company": "Amazon",
+   "job_id": "10631740",
+   "title": "Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps",
+   "location": "Mumbai, Maharashtra, IND",
+   "posted": "December 17, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops",
+   "source": "amazon",
+   "details": {
+    "tech": [
+     "AWS"
+    ],
+    "experience": "2+ years",
+    "employment": "Full time",
+    "category": "Operations, IT, & Support Engineering",
+    "posted_date": "2026-12-17",
+    "summary": "requires hands-on management of mechanical infrastructure, including preventive maintenance, troubleshooting, and emergency response. The position will require 24x7 on-call support and rotational shifts (need basis general shift).\nKey job responsibilities\nFollowing are the primary responsibilities (but not limited to) of Data Center Engineering Operations (DCEO) Engineer:\n Operations and Maintenance:\n · Ownership of all Data Center changes/events/incidents/problems from beginning to end as well as overseeing the completion of post-mortems, root cause analysis and follow-up resolution actions.\n · Responsible for ensuring maintenance/ repairs of site-critical facility infrastructure or a Data…"
+   }
+  },
   {
    "company": "Amazon",
    "job_id": "10624370",

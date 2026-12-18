@@ -1,37 +1,58 @@
 {
- "ran_at": "2026-12-17T18:48+00:00",
+ "ran_at": "2026-12-18T09:54+00:00",
  "counts": {
-  "fetched": 358,
-  "relevant": 3,
-  "new": 0,
+  "fetched": 350,
+  "relevant": 4,
+  "new": 2,
   "by_company": {
-   "Amazon": 358
+   "Amazon": 350
   }
  },
  "errors": [
   "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
-  "CSG International: 429 Client Error: Too Many Requests for url: https://csgi.wd5.myworkdayjobs.com/wday/cxs/csgi/CSGCareers/jobs",
-  "Marsh McLennan: 429 Client Error: Too Many Requests for url: https://mmc.wd1.myworkdayjobs.com/wday/cxs/mmc/MMC/jobs",
+  "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
+  "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
   "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
  "jobs": [
   {
    "company": "Amazon",
-   "job_id": "10631741",
-   "title": "Data Center Engineering Operations engineer, BOM Infraops ",
+   "job_id": "10633020",
+   "title": "Associate, ML Data Operations, GO-AI Operations",
    "location": "Mumbai, Maharashtra, IND",
-   "posted": "December 17, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops",
+   "posted": "December 18, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations",
+   "source": "amazon",
+   "details": {
+    "tech": [
+     "SQL",
+     "Machine Learning",
+     "Computer Vision"
+    ],
+    "experience": "Entry level",
+    "employment": "Full time",
+    "category": "Administrative Support",
+    "posted_date": "2026-12-18",
+    "summary": "This is a non-technical, operational role that requires adhering to process oriented, not programming skills. The Associate will perform precise annotation tasks, adhering to goals for accuracy (quality) and speed (productivity). The candidate is expected to demonstrate: \n• Perform precise and consistent annotations across multiple data types (image, video, and text). This includes mastering techniques like object detection, semantic segmentation (pixel-level labeling), object tracking in video, and open-text evaluation. \n• Proactively identify and correct errors, ensuring high data integrity and making obsessive precision crucial for model training. \n• Leverage strong judgment to address…"
+   }
+  },
+  {
+   "company": "Amazon",
+   "job_id": "10631738",
+   "title": "Data Centre Engineering Operations Engineer, Data Centre Engineering Operations (Level 4)",
+   "location": "Mumbai, Maharashtra, IND",
+   "posted": "December 18, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10631738/data-centre-engineering-operations-engineer-data-centre-engineering-operations-level-4",
    "source": "amazon",
    "details": {
     "tech": [
      "AWS"
     ],
-    "experience": "2+ years",
+    "experience": "4+ years",
     "employment": "Full time",
-    "category": "Operations, IT, & Support Engineering",
-    "posted_date": "2026-12-17",
-    "summary": "requires hands-on management of mechanical infrastructure, including preventive maintenance, troubleshooting, and emergency response. The position will require 24x7 on-call support and rotational shifts (need basis general shift). \nKey job responsibilities\n Following are the primary responsibilities (but not limited to) of Data Center Engineering Operations (DCEO) Engineer:\n Operations and Maintenance:\n · Ownership of all Data Center changes/events/incidents/problems from beginning to end as well as overseeing the completion of post-mortems, root cause analysis and follow-up resolution actions.\n · Responsible for ensuring maintenance/ repairs of site-critical facility infrastructure or a…"
+    "category": "Facilities, Maintenance, & Real Estate",
+    "posted_date": "2026-12-18",
+    "summary": "The Data Center Engineering Operation Engineer is responsible for ensuring that all electrical, mechanical, and fire/life safety equipment within the data center is operating within contract parameters within facilities. Often this will be including risk management and mitigation, corrective and preventative maintenance of critical infrastructure, vendor management and metric reporting.\n• Act as the site primary point of contact for internal and external stakeholders involving communication and relationship management.\n• Meet daily hours of operations, on call requirements and response during rotations.\n• Manage minor and major planned and unplanned site works for critical infrastructure,…"
    }
   },
   {

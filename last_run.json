@@ -1,58 +1,37 @@
 {
- "ran_at": "2026-12-18T09:54+00:00",
+ "ran_at": "2026-12-18T18:35+00:00",
  "counts": {
-  "fetched": 350,
-  "relevant": 4,
-  "new": 2,
+  "fetched": 384,
+  "relevant": 3,
+  "new": 0,
   "by_company": {
-   "Amazon": 350
+   "CSG International": 30,
+   "Amazon": 354
   }
  },
  "errors": [
-  "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
-  "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
+  "PTC: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs",
   "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
   "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
  "jobs": [
   {
-   "company": "Amazon",
-   "job_id": "10633020",
-   "title": "Associate, ML Data Operations, GO-AI Operations",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "December 18, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations",
-   "source": "amazon",
+   "company": "CSG International",
+   "job_id": "32236",
+   "title": "Product Support Analyst I",
+   "location": "India Remote",
+   "posted": "Posted 25 Days Ago",
+   "url": "https://csgi.wd5.myworkdayjobs.com/en-US/CSGCareers/job/India-Remote/Product-Support-Analyst-I_32236",
+   "source": "workday",
    "details": {
     "tech": [
-     "SQL",
-     "Machine Learning",
-     "Computer Vision"
+     "R"
     ],
-    "experience": "Entry level",
+    "experience": "1–3 years",
     "employment": "Full time",
-    "category": "Administrative Support",
-    "posted_date": "2026-12-18",
-    "summary": "This is a non-technical, operational role that requires adhering to process oriented, not programming skills. The Associate will perform precise annotation tasks, adhering to goals for accuracy (quality) and speed (productivity). The candidate is expected to demonstrate: \n• Perform precise and consistent annotations across multiple data types (image, video, and text). This includes mastering techniques like object detection, semantic segmentation (pixel-level labeling), object tracking in video, and open-text evaluation. \n• Proactively identify and correct errors, ensuring high data integrity and making obsessive precision crucial for model training. \n• Leverage strong judgment to address…"
-   }
-  },
-  {
-   "company": "Amazon",
-   "job_id": "10631738",
-   "title": "Data Centre Engineering Operations Engineer, Data Centre Engineering Operations (Level 4)",
-   "location": "Mumbai, Maharashtra, IND",
-   "posted": "December 18, 2026",
-   "url": "https://www.amazon.jobs/en/jobs/10631738/data-centre-engineering-operations-engineer-data-centre-engineering-operations-level-4",
-   "source": "amazon",
-   "details": {
-    "tech": [
-     "AWS"
-    ],
-    "experience": "4+ years",
-    "employment": "Full time",
-    "category": "Facilities, Maintenance, & Real Estate",
-    "posted_date": "2026-12-18",
-    "summary": "The Data Center Engineering Operation Engineer is responsible for ensuring that all electrical, mechanical, and fire/life safety equipment within the data center is operating within contract parameters within facilities. Often this will be including risk management and mitigation, corrective and preventative maintenance of critical infrastructure, vendor management and metric reporting.\n• Act as the site primary point of contact for internal and external stakeholders involving communication and relationship management.\n• Meet daily hours of operations, on call requirements and response during rotations.\n• Manage minor and major planned and unplanned site works for critical infrastructure,…"
+    "category": "",
+    "posted_date": "2026-11-23",
+    "summary": "Hi, I'm Arpana D.R , your Recruiter and guide to joining CSG! We are excited to learn more about you and your unique background.\n At CSG, you're more than your resume. We want your diverse perspective and unique background to help us enrich the work we do together. We believe that by channelling the power of all, we make ordinary customer and employee experiences extraordinary.\n This is your opportunity to join one of our high-performing teams. Channel the power of YOU and begin the journey to becoming a CSGer.\n We are looking for Product Support Analyst I who will:  \n You will accept incoming phone calls from external customers (such as Merchants, Resellers and ISO’s), Transaction…"
    }
   },
   {

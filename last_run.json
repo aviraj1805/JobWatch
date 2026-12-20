@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-19T18:00+00:00",
+ "ran_at": "2026-12-20T09:37+00:00",
  "counts": {
   "fetched": 347,
   "relevant": 2,
@@ -9,8 +9,8 @@
   }
  },
  "errors": [
-  "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
-  "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
+  "PTC: 429 Client Error: Too Many Requests for url: https://ptc.wd1.myworkdayjobs.com/wday/cxs/ptc/PTC/jobs",
+  "CSG International: 429 Client Error: Too Many Requests for url: https://csgi.wd5.myworkdayjobs.com/wday/cxs/csgi/CSGCareers/jobs",
   "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
   "Synechron: 429 Client Error: Too Many Requests for url: https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/SynechronCareers/jobs"
  ],

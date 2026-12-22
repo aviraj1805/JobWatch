@@ -1,20 +1,40 @@
 {
- "ran_at": "2026-12-21T21:56+00:00",
+ "ran_at": "2026-12-22T10:34+00:00",
  "counts": {
-  "fetched": 345,
-  "relevant": 2,
-  "new": 0,
+  "fetched": 340,
+  "relevant": 3,
+  "new": 1,
   "by_company": {
-   "Amazon": 345
+   "Amazon": 340
   }
  },
  "errors": [
   "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
-  "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
+  "CSG International: 429 Client Error: Too Many Requests for url: https://csgi.wd5.myworkdayjobs.com/wday/cxs/csgi/CSGCareers/jobs",
   "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
   "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
  "jobs": [
+  {
+   "company": "Amazon",
+   "job_id": "10634968",
+   "title": "Data Center Logistics Specialist, Data Center Logistics Specialist",
+   "location": "Mumbai, Maharashtra, IND",
+   "posted": "December 22, 2026",
+   "url": "https://www.amazon.jobs/en/jobs/10634968/data-center-logistics-specialist-data-center-logistics-specialist",
+   "source": "amazon",
+   "details": {
+    "tech": [
+     "AWS",
+     "Excel"
+    ],
+    "experience": "2+ years",
+    "employment": "Full time",
+    "category": "Operations, IT, & Support Engineering",
+    "posted_date": "2026-12-22",
+    "summary": "Key job responsibilities\nLogistics Specialists are expected to understand all aspects of transportation, shipping and receiving as well as inventory control, adhere to strict safety standards, maintain very high quality, and be willing and able to work on material handling equipment (i.e Pallet Jack).\n - Completing manual tasks, such as assembling, addressing and arranging for the shipment of materials, handling incoming shipments, unpack boxes and verify contents\n - Load and unload large equipment utilizing pallet jacks\n - Maintain accountability of in-stock components as well as receive and process inbound shipments\n - Assist with ongoing requests to ensure that proper stock levels are…"
+   }
+  },
   {
    "company": "Amazon",
    "job_id": "10624370",

@@ -1,18 +1,18 @@
 {
- "ran_at": "2026-12-30T11:00+00:00",
+ "ran_at": "2026-12-30T20:31+00:00",
  "counts": {
-  "fetched": 340,
+  "fetched": 353,
   "relevant": 2,
   "new": 0,
   "by_company": {
-   "Amazon": 340
+   "Amazon": 353
   }
  },
  "errors": [
   "PTC: robots.txt for ptc.wd1.myworkdayjobs.com returned HTTP 429",
   "CSG International: robots.txt for csgi.wd5.myworkdayjobs.com returned HTTP 429",
   "Marsh McLennan: robots.txt for mmc.wd1.myworkdayjobs.com returned HTTP 429",
-  "Synechron: 429 Client Error: Too Many Requests for url: https://synechron.wd1.myworkdayjobs.com/wday/cxs/synechron/SynechronCareers/jobs"
+  "Synechron: robots.txt for synechron.wd1.myworkdayjobs.com returned HTTP 429"
  ],
  "jobs": [
   {
